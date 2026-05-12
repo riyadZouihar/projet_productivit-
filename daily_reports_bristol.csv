@@ -1,0 +1,646 @@
+date_enregistrement,nom_tache,nom_zone,niveau,quantite,unite
+2026-02-05,effectif,,,,
+2026-02-06,Travaux  de maçonnerie,Zone 1,SSOL,30,m²
+2026-02-06,Finition et pose des rogares,Zone 1,SSOL,,m²
+2026-02-06,Coulage dallage sous-sol,Zone 1,SSOL,32,M3
+2026-02-07,Travaux  de maçonnerie + pose et finition des regares,Zone 1,SSOL,30,m²
+2026-02-07,Travaux de Maçonnerie,Zone 1,RDC,46,m²
+2026-02-07,Coffrage escaliers 1,Zone 1,RDC,,
+2026-02-07,Coffrage PH R+2,Zone 1,R+2,80,m²
+2026-02-07,Coffrage élévation  R+2,Zone 4,R+2,12,m²
+2026-02-07,Coulage élévation R+2,Zone 4,R+2,10.5,M3
+2026-02-07,Coffrage jardin ( les poutres ),Zone 3,R+1,20,m²
+2026-02-07,Pose de PTE Jalssek,Zone 2,R+1,,M
+2026-02-07,Ferraillage et travaux de cables poste tension,Zone 1,R+2,7,T
+2026-02-08,Travaux  de maçonnerie + pose et finition des regares,Zone 1,SSOL,6,m²
+2026-02-08,Travaux de Maçonnerie,Zone 1,RDC,8,m²
+2026-02-08,Coffrage PH R+2,Zone 1,R+2,15,m²
+2026-02-08,Coulage élévation  R+2,Zone 4,R+2,12,m3
+2026-02-08,Coffrage jardin ( les poutres ),Zone 4,SSOL,10,m²
+2026-02-08,Pose de PTE Jalssek,Zone 2,R+1,,M
+2026-02-08,Travaux de cable poste tension,Zone 1,R+2,,
+2026-02-08,Ferraillage,Zone 3,R+1,7,T
+2026-02-09,effectif,,,,
+2026-02-10,Coffrage et coulage élévation,Zone 2,R+2,12.5,m3
+2026-02-10,Coffrage PH R+2,Zone 2,R+2,50,m²
+2026-02-10,Ferraillage Dalle sous-sol,Zone 2,R+2,5,t
+2026-02-10,Ferraillage linteaux et raidisseur,Zone 1,RDC,,
+2026-02-10,Ferraillage et coffrage poutres jardinière,Zone 1,RDC,15,m²
+2026-02-10,Câbles post-tension,Zone 1,RDC,,
+2026-02-10,Maçonnerie,Zone 1,RDC,34,m²
+2026-02-10,Maçonnerie,Zone 1,RDC,30,m²
+2026-02-10,Réseau sous dallage,Zone 1,RDC,,
+2026-02-10,Ferraillage poinçonnement PH1er,Zone 3,,,
+2026-02-10,Coffrage Escalier 2,Zone 3,,,
+2026-02-10,Coulage PH R+2,Zone 1,R+2,311,m3
+2026-02-11,Coffrage et coulage élévation,Zone 2,R+2,21.5,m3
+2026-02-11,Coffrage et coulage élévation,Zone 4,R+2,21.5,m3
+2026-02-11,Coffrage PH R+2,Zone 2,R+2,100,m²
+2026-02-11,Coulage Dalle sous-sol,Zone 4,SSOL,26,m²
+2026-02-11,Ferraillage linteaux et raidisseur,Zone 4,,6.138,t
+2026-02-11,Ferraillage et coffrage poutres jardinière,Zone 3,,15,m²
+2026-02-11,Maçonnerie,Zone 1,RDC,75,m²
+2026-02-11,Maçonnerie,Zone 2,RDC,75,m²
+2026-02-11,Réseau sous dallage,Zone 4,SSOL,30,m²
+2026-02-11,Coffrage et ferraillage Escalier 1,Zone 2,,2.372,t
+2026-02-11,Coffrage Escalier 3,Zone 4,,27,m²
+2026-02-11,Traçage et pose et coupure des câbles,Zone 2,,58,ml
+2026-02-11,Pose ferraillage des poteaux,Zone 4,,60,m²
+2026-02-11,Décoffrage PH R+2,Zone 1,R+2,63,m²
+2026-02-11,Pose des gardes corps PH R+2,Zone 2,R+2,12,ml
+2026-02-11,Montage des réservations PH R+2,Zone 2,R+2,100,m²
+2026-02-11,Pose des PTE PHR+1,Zone 2,R+1,10,m²
+2026-02-11,Décoffrage PH R+2,Zone 4,R+2,60,m²
+2026-02-12,effectif,,,,
+2026-02-13,effectif,,,,
+2026-02-14,effectif,,,,
+2026-02-15,effectif,,,,
+2026-02-16,Coffrage et coulage élévation,Zone 1,R+3,11.5,m3
+2026-02-16,Coffrage et coulage élévation,Zone 3,R+3,11.5,m3
+2026-02-16,Coffrage et coulage élévation,Zone 4,R+3,11.5,m3
+2026-02-16,Coffrage PHR+2,Zone 2,R+2,55,m²
+2026-02-16,Coffrage PHR+2,Zone 4,R+2,55,m²
+2026-02-16,Coffrage poutres PH R+1,Zone 3,R+1,20,m²
+2026-02-16,Ferraillage linteaux et raidisseur,Zone 3,R+1,15,m²
+2026-02-16,Ferraillage PH R+2,Zone 2,R+2,60,m²
+2026-02-16,Pose des PTE,Zone 2,,14,m²
+2026-02-16,Coffrage escalier 1,Zone 2,,30,m²
+2026-02-16,Câbles post-tension,Zone 2,R+2,70,ml
+2026-02-16,Maçonnerie,Zone 2,R+2,80,m²
+2026-02-16,Topik PH R+1,Zone 2,R+1,60,m²
+2026-02-16,Topik PH R+1,Zone 4,R+1,60,m²
+2026-02-16,Réseau sous dallage,Zone 4,SSOL,30,m²
+2026-02-16,Coffrage et coulage élévation,Zone 3,R+3,16.5,m3
+2026-02-16,Coffrage et coulage élévation,Zone 1,R+3,10,m3
+2026-02-16,Coffrage et coulage élévation,Zone 4,R+3,10,m3
+2026-02-17,Coffrage et coulage élévation 3e étage,Zone 4,,21,m3
+2026-02-17,Maçonnerie,Zone 4,,80,m²
+2026-02-17,1e rang de maçonnerie,Zone 2,R+1,40,m²
+2026-02-17,Décoffrage escalier 1,Zone 2,,30,m²
+2026-02-17,Réseau sous dallage,Zone 4,SSOL,33,m²
+2026-02-17,Pose des PTE façade,Zone 1,,15,ml
+2026-02-17,Pose des PTE façade,Zone 4,,15,ml
+2026-02-17,Coffrage PH R+2,Zone 3,R+2,55,m²
+2026-02-17,Coffrage PH R+2,Zone 4,R+2,55,m²
+2026-02-17,Topik,Zone 4,,60,m²
+2026-02-17,Coffrage PH R+2,Zone 2,R+2,65,m²
+2026-02-17,Ferraillage PH R+2,Zone 2,R+2,60,m²
+2026-02-17,Ferraillage des raidisseurs,Zone 1,,30,m²
+2026-02-17,Ferraillage des raidisseurs,Zone 4,,30,m²
+2026-02-17,Finition et pose des câbles,Zone 2,R+2,45,ml
+2026-02-17,Coffrage escalier 5,Zone 3,,30,m²
+2026-02-17,Coffrage PH R+1,Zone 3,R+1,55,m²
+2026-02-17,Pose du garde corps PH R+1,Zone 3,R+1,10,ml
+2026-02-18,Ferraillage PH R+2,Zone 2,R+2,40,m²
+2026-02-18,Coffrage et coulage élévation 3e étage,Zone 1,,10.5,m3
+2026-02-18,Coffrage PH R+2,Zone 2,R+2,55,m²
+2026-02-18,Coulage PH R+2,Zone 2,R+2,276,m3
+2026-02-18,Pose des garde corps,Zone 2,R+2,15,ml
+2026-02-18,Pose des PVC en PH R+2,Zone 2,R+2,50,m²
+2026-02-18,Pose des PTE PH R+1,Zone 4,R+1,16,ml
+2026-02-18,Coffrage PH R+2,Zone 4,R+2,60,m²
+2026-02-18,Décoffrage PH R+1,Zone 4,R+1,50,m²
+2026-02-18,maçonnerie,Zone 4,,90,m²
+2026-02-18,1e rang de maçonnerie,Zone 1,R+1,30,m²
+2026-02-18,Pose et finition des câbles,Zone 1,R+1,48,ml
+2026-02-18,Traçage des câbles,Zone 1,R+1,60,ml
+2026-02-18,Réseau sous dallage,Zone 4,SSOL,30,m²
+2026-02-18,nettoyage,,,,
+2026-02-18,Décoffrage PH R+1,Zone 4,R+1,56,m²
+2026-02-18,Coffrage PH R+1,Zone 3,R+1,50,m²
+2026-02-18,Coffrage PH R+3,Zone 3,R+3,40,m²
+2026-02-19,Coffrage et coulage élévation PH R+3,Zone 1,R+3,10,m3
+2026-02-19,Décoffrage PH R+2,Zone 2,R+2,45,m²
+2026-02-19,Coffrage PH R+1,Zone 3,R+1,55,m²
+2026-02-19,Ferraillage linteaux et raidisseur,Zone 3,,30,m²
+2026-02-19,Ferraillage PH R+1,Zone 3,R+1,40,m²
+2026-02-19,Décoffrage réservations PH R+2,Zone 1,R+2,35,m²
+2026-02-19,Décoffrage PH R+2,Zone 1,R+2,60,m²
+2026-02-19,Coffrage PH R+3,Zone 1,R+3,50,m²
+2026-02-19,Coffrage et grattage poutres jardinière,Zone 3,,30,m²
+2026-02-19,maçonnerie,Zone 1,SSOL,50,m²
+2026-02-19,maçonnerie,Zone 1,RDC,55,m²
+2026-02-19,maçonnerie,Zone 1,R+1,45,m²
+2026-02-19,Coffrage escalier 2,Zone 2,,30,m²
+2026-02-19,Coffrage raidisseurs,Zone 1,SSOL,30,m²
+2026-02-19,Réseau sous dallage,Zone 4,SSOL,30,m²
+2026-02-19,Pose des PTE ph R+1,Zone 3,R+1,12,ml
+2026-02-19,Coffrage PH R+2,Zone 4,R+2,50,m²
+2026-02-19,Décoffrage PH R+1,Zone 4,R+1,50,m²
+2026-02-19,Tirage des câbles PH R+2,Zone 1,R+2,75,ml
+2026-02-19,Pose et finition des câbles PH R+1,Zone 3,R+1,60,ml
+2026-02-20,Coffrage et coulage élévation PH R+3,Zone 1,R+3,8,m3
+2026-02-20,Maçonnerie,Zone 1,SSOL,60,m²
+2026-02-20,Coffrage raidisseur,Zone 1,SSOL,26,m²
+2026-02-20,Coffrage escalier 2,Zone 2,,38,m²
+2026-02-20,Réseau sous dallage,Zone 4,SSOL,50,m²
+2026-02-20,Nettoyage,Zone 1,,,
+2026-02-20,Ferraillage PH R+1,Zone 3,R+1,50,m²
+2026-02-20,Ferraillage des linteaux RDC,Zone 1,RDC,36,m²
+2026-02-20,Ferraillage des linteaux RDC,Zone 4,RDC,36,m²
+2026-02-20,Ferraillage dalle SSOL,Zone 4,SSOL,45,m²
+2026-02-20,Coffrage PH R+1,Zone 3,R+1,55,m²
+2026-02-20,Pose des PVC et PTE,Zone 3,R+1,20,ml
+2026-02-20,Pose et finition des câbles PH R+1,Zone 3,R+1,48,ml
+2026-02-20,Tirage des câbles PH R+1,Zone 4,R+1,60,ml
+2026-02-20,Coffrage PH R+2,Zone 4,R+2,40,m²
+2026-02-20,Pose des PTE PH R+2,Zone 4,R+2,16,ml
+2026-02-20,Décoffrage PH R+2,Zone 1,R+2,48,m²
+2026-02-20,Décoffrage élévation R+3,Zone 1,R+3,40,m²
+2026-02-21,Coffrage PH R+1,Zone 3,R+1,50,m²
+2026-02-21,Pose des PTE,Zone 4,,15,ml
+2026-02-21,Décoffrage PH R+2,Zone 1,R+2,54,m²
+2026-02-21,Coffrage PH R+2,Zone 4,R+2,52,m²
+2026-02-21,Nettoyage,Zone 4,,,
+2026-02-21,Coffrage PH R+1,Zone 3,R+1,60,m²
+2026-02-21,Coffrage Réservations PH R+2,Zone 1,R+2,40,m²
+2026-02-21,Coffrage PH R+2,Zone 4,R+2,55,m²
+2026-02-21,Injection des câbles,Zone 4,,60,m3
+2026-02-21,Coffrage et coulage élévation PH R+3,Zone 1,R+3,10.5,m3
+2026-02-21,Coffrage et coulage élévation PH R+3,Zone 2,R+3,10.5,m3
+2026-02-21,Décoffrage élévation PH R+3,Zone 1,R+3,30,m²
+2026-02-21,Décoffrage élévation PH R+3,Zone 2,R+3,30,m²
+2026-02-22,Pose des PTE PH R+1,Zone 3,R+1,15,ml
+2026-02-22,Décoffrage PH RDC,Zone 3,RDC,50,m²
+2026-02-22,Coffrage PH R+2,Zone 4,R+2,60,m²
+2026-02-22,Rangement et nettoyage,Zone 4,,,
+2026-02-22,Coffrage PH R+1,Zone 3,R+1,56,m²
+2026-02-22,Décoffrage Raidisseurs et linteaux RDC,Zone 1,RDC,40,m²
+2026-02-22,Décoffrage Raidisseurs et linteaux RDC,Zone 2,RDC,40,m²
+2026-02-22,Coffrage escalier 2,Zone 2,,30,m²
+2026-02-22,Réseau sous dallage,Zone 4,SSOL,40,m²
+2026-02-22,Ferraillage PH R+1,Zone 3,R+1,80,m²
+2026-02-22,Pose des cables PH R+1,Zone 3,R+1,50,ml
+2026-02-23,Coffrage et coulage élévation R+3,Zone 2,R+3,14.5,m3
+2026-02-23,Ferraillage PH R+1,Zone 3,R+1,80,m²
+2026-02-23,Ferraillage chapiteaux PH R+2,Zone 4,R+2,38,m²
+2026-02-23,Finition des câbles PH R+1,Zone 3,R+1,60,ml
+2026-02-23,Coffrage PH R+1,Zone 3,R+1,56,m²
+2026-02-23,Décoffrage décaissés PH R+2,Zone 2,R+2,35,m²
+2026-02-23,Coffrage escalier et ascenseur PH R+1,Zone 3,R+1,20,m²
+2026-02-23,Coffrage PH R+2,Zone 4,R+2,65,m²
+2026-02-23,Coffrage poutre jardinière,Zone 3,,20,m²
+2026-02-23,Décoffrage RDC,Zone 3,RDC,40,m²
+2026-02-23,Pose PTE PH R+2,Zone 4,R+2,10,ml
+2026-02-23,Réseau sous dallage,Zone 3,,40,m²
+2026-02-23,Coulage PH R+1,Zone 1,R+1,210.5,m3
+2026-02-23,maçonnerie SSOL,Zone 1,SSOL,60,m²
+2026-02-23,maçonnerie RDC,Zone 1,RDC,76,m²
+2026-02-23,maçonnerie R+1,Zone 1,R+1,60,m²
+2026-02-24,Pose des PTE PH R+2,Zone 1,R+2,20,ml
+2026-02-24,Pose Topik PH R+2,Zone 4,R+2,50,m²
+2026-02-24,Décoffrage PH R+2,Zone 1,R+2,40,m²
+2026-02-24,Nettoyage,Zone 1,,,
+2026-02-24,Coffrage et coulage élévations R+3,Zone 2,R+3,21,m3
+2026-02-24,Réseau sous dallage,Zone 4,,40,m²
+2026-02-24,Ferraillage poutres PH R+2,Zone 4,R+2,30,m²
+2026-02-24,Coupure des câbles,Zone 4,,45,ml
+2026-02-24,Tirage des câbles,Zone 3,,36,ml
+2026-02-24,Coffrage PH R+2,Zone 4,R+2,70,m²
+2026-02-24,Décoffrage réservations PH R+1,Zone 3,R+1,40,m²
+2026-02-24,Décoffrage PH R+2,Zone 1,R+2,50,m²
+2026-02-24,Décoffrage PH RDC,Zone 3,RDC,45,m²
+2026-02-24,Coffrage réservations PH R+2,Zone 1,R+2,25,m²
+2026-02-24,maçonnerie SSOL,Zone 1,SSOL,65,m²
+2026-02-24,maçonnerie RDC,Zone 1,RDC,72,m²
+2026-02-24,maçonnerie R+1,Zone 1,R+1,85,m²
+2026-02-25,Réseau sous dallage,Zone 4,,100,m²
+2026-02-25,Décoffrage PH RDC,Zone 3,RDC,20,m²
+2026-02-25,Décoffrage PH R+2,Zone 1,R+2,85,m²
+2026-02-25,Coffrage PH R+2,Zone 4,R+2,40,m²
+2026-02-25,Coffrage PH R+3,Zone 1,R+3,34,m²
+2026-02-25,Coffrage PH R+2,Zone 3,R+2,30,m²
+2026-02-25,Pose des PTE,Zone 1,,23,ml
+2026-02-25,Coffrage des réservations PH R+2,Zone 1,R+2,18,m²
+2026-02-25,Coffrage et coulage élévations R+2 et R+3,Zone 2,R+3,11.5,m3
+2026-02-25,Coffrage et coulage élévations R+2 et R+3,Zone 3,R+3,11.5,m3
+2026-02-25,Coffrage élévation R+3,Zone 2,R+3,30,m²
+2026-02-25,Nettoyage,Zone 2,,,
+2026-02-25,Ferraillage PH R+2,Zone 4,R+2,200,m²
+2026-02-25,Traçage des câbles PH R+2,Zone 4,R+2,150,m²
+2026-02-25,Injection PH RDC,Zone 1,RDC,240,m²
+2026-02-25,Injection PH RDC,Zone 2,RDC,240,m²
+2026-02-25,Tirage des câbles PH R+2,Zone 1,R+2,300,m²
+2026-02-25,Tirage des câbles PH R+2,Zone 2,R+2,300,m²
+2026-02-25,Maçonnerie SSOL,Zone 1,SSOL,30,m²
+2026-02-25,Maçonnerie SSOL,Zone 2,SSOL,30,m²
+2026-02-25,Maçonnerie RDC,Zone 1,RDC,70,m²
+2026-02-25,Maçonnerie R+1,Zone 1,R+1,130,m²
+2026-02-26,Décoffrage PH R+2,Zone 1,R+2,90,m²
+2026-02-26,Décoffrage PH RDC,Zone 3,RDC,18,m²
+2026-02-26,Coffrage réservations PH R+2,Zone 1,R+2,13,m²
+2026-02-26,Injection cables PH SSOL,,SSOL,200,m²
+2026-02-26,Tirage des câbles PH R+2,,R+2,280,m²
+2026-02-26,Coupure et pose des câbles,Zone 3,,200,m²
+2026-02-26,Pose des PTE,Zone 1,,21,ml
+2026-02-26,Coffrage des poutres PH R+3,Zone 1,R+3,14,ml
+2026-02-26,Décoffrage poutres PH R+2,Zone 1,R+2,16,ml
+2026-02-26,Coffrage PH R+2,Zone 3,R+2,55,m²
+2026-02-26,Coffrage poinçonnement poteaux PH R+2,Zone 1,R+2,10,m²
+2026-02-26,Coffrage poinçonnement poteaux PH R+2,Zone 4,R+2,10,m²
+2026-02-26,Ferraillage PH R+2,Zone 4,R+2,90,m²
+2026-02-26,Ferraillage linteaux,Zone 1,,50,m²
+2026-02-26,Ferraillage linteaux,Zone 2,,50,m²
+2026-02-26,Coulage dallage,Zone 4,,75,m3
+2026-02-26,Coffrage PH R+2,Zone 4,R+2,120,m²
+2026-02-26,Coffrage et coulage élévations R+2,Zone 3,R+2,15,m3
+2026-02-26,Coffrage poutres PH R+2,Zone 4,R+2,27,m²
+2026-02-26,Maçonnerie SSOL,Zone 1,SSOL,54,m²
+2026-02-26,Maçonnerie RDC,Zone 1,RDC,73,m²
+2026-02-26,Maçonnerie R+1,Zone 1,R+1,139,m²
+2026-02-27,Coffrage PH R+2,Zone 4,R+2,200,m²
+2026-02-27,Ferraillage PH R+2,Zone 4,R+2,130,m²
+2026-02-27,Coupure et pose des câbles en PH R+2,Zone 4,R+2,300,m²
+2026-02-27,Coulage des réservations PH R+2,Zone 1,R+2,5,m3
+2026-02-27,Coulage des réservations PH R+2,Zone 2,R+2,5,m3
+2026-02-27,Décoffrage PH R+2,Zone 1,R+2,80,m²
+2026-02-27,Décoffrage PH RDC,Zone 3,RDC,43,m²
+2026-02-27,Coffrage poteaux R+2,Zone 3,R+2,30,m²
+2026-02-27,Coffrage voile R+3,Zone 2,R+3,14,m²
+2026-02-27,Maçonnerie SSOL,Zone 1,SSOL,40,m²
+2026-02-27,Maçonnerie SSOL,Zone 2,SSOL,40,m²
+2026-02-27,Maçonnerie RDC,Zone 1,RDC,72,m²
+2026-02-27,Maçonnerie R+1,Zone 1,R+1,70,m²
+2026-02-27,Coffrage poutre PH R+2,Zone 3,R+2,15,m²
+2026-02-27,Coffrage PH R+2,Zone 3,R+2,50,m²
+2026-02-27,Décoffrage poutre PH R+1,Zone 3,R+1,14,m²
+2026-02-28,Coffrage et coulage élévations R+2,Zone 3,R+2,10,m3
+2026-02-28,Coffrage et coulage élévations R+3,Zone 2,R+3,10,m3
+2026-02-28,Décoffrage PH RDC,Zone 3,RDC,50,m²
+2026-02-28,Coupure et pose des câbles PH R+2,Zone 4,R+2,240,m²
+2026-02-28,Ferraillage PH R+2,Zone 4,R+2,250,m²
+2026-02-28,Injection des câbles PH RDC,,RDC,200,m²
+2026-02-28,Coffrage PH R+2,Zone 4,R+2,230,m²
+2026-02-28,Coffrage poinçonnements PH R+2,Zone 3,R+2,32,m²
+2026-02-28,Pose des PTE PH R+1,Zone 3,R+1,26,ml
+2026-02-28,Coffrage poutre PH R+2,Zone 3,R+2,23,m²
+2026-02-28,Pose Duka PH R+2,Zone 3,R+2,20,m²
+2026-02-28,Maçonnerie SSOL,Zone 1,SSOL,40,m²
+2026-02-28,Maçonnerie R+1,Zone 1,R+1,85,m²
+2026-02-28,Maçonnerie RDC,Zone 1,RDC,73,m²
+2026-03-01,effectif,,,,
+2026-03-02,Coffrage et coulage élévations R+2,Zone 3,R+2,6,m3
+2026-03-02,Ferraillage PH R+2,Zone 4,R+2,2600,Kg
+2026-03-02,Ferraillage Linteaux et raidisseurs,Zone 1,,120,ml
+2026-03-02,Coffrage PH R+2,Zone 4,R+2,230,m²
+2026-03-02,Pose et finition des cables,Zone 4,,180,m²
+2026-03-02,Coffrage PH R+3,Zone 1,R+3,30,m²
+2026-03-02,Décoffrage PH R+2,Zone 1,R+2,55,m²
+2026-03-02,Maçonnerie SSOL,Zone 4,SSOL,42,m²
+2026-03-02,Décoffrage PH RDC,Zone 3,RDC,54,m²
+2026-03-02,Pansage et finition du voile périphérique,Zone 2,,16,ml
+2026-03-02,Maçonnerie RDC,Zone 2,RDC,72,m²
+2026-03-02,Coulage des raidisseurs RDC,Zone 2,RDC,17,ml
+2026-03-02,Maçonnerie R+1,Zone 1,R+1,80,m²
+2026-03-02,Coulage des raidisseurs R+1,Zone 1,R+1,27,ml
+2026-03-03,Pose Topik PH R+3,Zone 1,R+3,26,m²
+2026-03-03,Décoffrage PH R+2,Zone 2,R+2,94,m²
+2026-03-03,Décoffrage PH RDC,Zone 3,RDC,45,m²
+2026-03-03,Coffrage et coulage élévation PH R+2,Zone 3,R+2,20,m²
+2026-03-03,Coulage PH R+2,Zone 4,R+2,272,m3
+2026-03-03,Coffrage PH R+2,Zone 3,R+2,220,m²
+2026-03-03,Finition de pose des cables PH R+2,Zone 4,R+2,300,m²
+2026-03-03,Ferraillage PH R+2,Zone 4,R+2,1800,Kg
+2026-03-03,Tirage des cables PH R+2,,R+2,200,m²
+2026-03-03,Coupure des cables PH R+2,Zone 3,R+2,250,m²
+2026-03-03,Pose des PTE PH R+1,Zone 1,R+1,10,ml
+2026-03-03,Maçonnerie SSOL,Zone 1,SSOL,42,m²
+2026-03-03,Maçonnerie RDC,Zone 1,RDC,65,m²
+2026-03-03,Maçonnerie R+1,Zone 1,R+1,80,m²
+2026-03-04,Ferraillage PH R+2,Zone 3,R+2,2000,Kg
+2026-03-04,Coupure des câbles PH R+2,Zone 3,R+2,42,unités
+2026-03-04,Traçage des câbles PH R+2,Zone 3,R+2,36,unités
+2026-03-04,Injection des câbles PH RDC,,RDC,18,unités
+2026-03-04,Coffrage et coulage élévations PH R+2,Zone 3,R+2,8,m3
+2026-03-04,Coffrage et coulage élévations PH R+3,Zone 2,R+3,6.5,m3
+2026-03-04,Coffrage PH R+2,Zone 3,R+2,65,m²
+2026-03-04,Décoffrage décaissées et réservations PH R+2,Zone 4,R+2,100,m²
+2026-03-04,Pose PTE PH R+1,Zone 3,R+1,15,ml
+2026-03-04,Coffrage poinçonnements PH R+2,Zone 3,R+2,30,m²
+2026-03-04,Pose Topik PH R+3,Zone 1,R+3,60,m²
+2026-03-04,Décoffrage PH R+2,Zone 1,R+2,100,m²
+2026-03-04,Maçonnerie SSOL,Zone 1,SSOL,46,m²
+2026-03-04,Maçonnerie RDC,Zone 1,RDC,65,m²
+2026-03-04,Maçonnerie R+1,Zone 1,R+1,80,m²
+2026-03-05,Coffrage PH R+2,Zone 3,R+2,50,m²
+2026-03-05,Décoffrage PH R+2,Zone 2,R+2,40,m²
+2026-03-05,Coffrage et coulage des élévations R+2 et R+3,Zone 2,R+3,20,m²
+2026-03-05,Coffrage poutres PH R+2,Zone 3,R+2,12,ml
+2026-03-05,Ferraillage  linteaux et raidisseurs,Zone 1,,11,kg
+2026-03-05,Ferraillage PH R+2,Zone 3,R+2,2000,kg
+2026-03-05,Coupure des cables PH R+2,Zone 3,R+2,20,unit
+2026-03-05,pose des cables PH R+2,Zone 3,R+2,28,unit
+2026-03-05,Tirage des cables PH R+2,,R+2,19,unit
+2026-03-05,Injection PH RDC,,RDC,15,unit
+2026-03-06,Coffrage PH R+2,Zone 3,R+2,90,m²
+2026-03-06,Décoffrage PH R+2,Zone 2,R+2,60,m²
+2026-03-06,Coffrage et coulage des élévations R+2 et R+3,Zone 2,R+3,30,m²
+2026-03-06,Coffrage poutres PH Jardinière,Zone 3,,12,ml
+2026-03-06,Ferraillage  linteaux et raidisseurs,Zone 1,,16,kg
+2026-03-06,Ferraillage PH R+2,Zone 3,R+2,1800,kg
+2026-03-06,Coupure des cables PH R+2,Zone 3,R+2,23,unit
+2026-03-06,pose des cables PH R+2,Zone 3,R+2,30,unit
+2026-03-06,Tirage des cables PH R+2,,R+2,20,unit
+2026-03-06,Injection PH RDC,,RDC,14,unit
+2026-03-07,Coffrage décrochement  RDC,Zone 3,RDC,14,ml
+2026-03-07,Coffrage et pose des sabot de PTE PH R+1,Zone 1,R+1,20,ml
+2026-03-07,Coffrage PH R+2,Zone 3,R+2,40,m²
+2026-03-07,Décoffrage des poutres PH R+2,Zone 2,R+2,23,ml
+2026-03-07,Coffrage et coulage élévations R+2 et R+3,Zone 2,R+3,9,m3
+2026-03-07,Coffrage et coulage élévations R+2 et R+3,Zone 3,R+3,9,m3
+2026-03-07,Coffrage et coulage élévations R+2 et R+3,Zone 4,R+3,9,m3
+2026-03-07,Coffrage des poutres PH R+3,Zone 1,R+3,38,ml
+2026-03-07,Pose du garde corps PH R+2,Zone 3,R+2,70,ml
+2026-03-07,Grattage et nettoyage PH R+2,Zone 3,R+2,28,m²
+2026-03-07,Ferraillage PH R+2,Zone 3,R+2,2800,kg
+2026-03-07,ferraillage décrochement RDC,Zone 3,RDC,17,kg
+2026-03-07,Ferraillage des escaliers,Zone 3,,68,Kg
+2026-03-07,Ferraillage des linteaux et raidisseurs,Zone 2,30,Kg
+2026-03-07,Ferraillage des linteaux et raidisseurs,Zone 4,30,Kg
+2026-03-07,Pose de cables PH R+2,Zone 3,R+2,48,unités
+2026-03-07,Tirage des cables PH R+2,Zone 2,R+2,36,unités
+2026-03-07,Injection des cables PH RDC,,RDC,30,unités
+2026-03-07,Ferraillage élévations,Zone 4,,60,Kg
+2026-03-07,Maçonnerie SSOL,Zone 1,SSOL,30,m²
+2026-03-07,Maçonnerie SSOL,Zone 4,SSOL,30,m²
+2026-03-07,Maçonnerie RDC,Zone 2,RDC,65,m²
+2026-03-07,Maçonnerie RDC,Zone 3,RDC,65,m²
+2026-03-07,Maçonnerie R+1,Zone 1,R+1,80,m²
+2026-03-07,Maçonnerie R+1,Zone 2,R+1,80,m²
+2026-03-08,effectif,,,,
+2026-03-09,Décoffrage des poutres PH R+2,Zone 2,R+2,16,ml
+2026-03-09,Coffrage décrochement RDC,Zone 3,RDC,12,ml
+2026-03-09,Coffrage PH R+3,Zone 1,R+3,60,m²
+2026-03-09,Coffrage des poutres PH R+3,Zone 1,R+3,24,m²
+2026-03-09,Pose des reservations PH R+2,Zone 3,R+2,4,unités
+2026-03-09,Coffrage ascenseur,Zone 3,,56,m²
+2026-03-09,Pose PVC pour décaissées PH R+2,Zone 3,R+2,10,unités
+2026-03-09,Tirage des cables PH R+2,,R+2,32,unités
+2026-03-09,Injection des cables PH R+1,,R+1,27,unités
+2026-03-09,Pose des cables PH R+2,Zone 3,R+2,45,unités
+2026-03-09,Ferraillage décrochement RDC,Zone 3,RDC,11,Kg
+2026-03-09,Ferraillage des linteaux et raidisseurs,Zone 2,,27,Kg
+2026-03-09,Ferraillage des linteaux et raidisseurs,Zone 4,,27,Kg
+2026-03-09,Ferraillage PH R+2,Zone 3,R+2,2300,kg
+2026-03-09,Ferraillage élévations R+3,Zone 4,R+3,70,Kg
+2026-03-09,Coffrage et coulage élévations  R+3,Zone 2,R+3,9,m3
+2026-03-09,Coffrage et coulage élévations  R+3,Zone 4,R+3,9,m3
+2026-03-09,Coffrage et traçage escalier 3,Zone 2,,80,m²
+2026-03-09,Coffrage PH R+3,Zone 1,R+3,74,m²
+2026-03-09,Maçonnerie SSOL,Zone 1,SSOL,39,m²
+2026-03-09,Maçonnerie SSOL,Zone 4,SSOL,39,m²
+2026-03-09,Maçonnerie RDC,Zone 2,RDC,64,m²
+2026-03-09,Maçonnerie RDC,Zone 3,RDC,64,m²
+2026-03-09,Maçonnerie R+1,Zone 1,R+1,70,m²
+2026-03-09,Maçonnerie R+1,Zone 2,R+1,70,m²
+2026-03-10,Pose des PTE PH R+2,Zone 2,R+2,16,ml
+2026-03-10,Coffrage du décrochement RDC,Zone 3,RDC,20,ml
+2026-03-10,Coffrage PH R+2,Zone 3,R+2,100,m²
+2026-03-10,Pose des câbles PH R+2,Zone 3,R+2,39,unités
+2026-03-10,Coffrage et coulage élévations R+2,Zone 4,R+2,13,m3
+2026-03-10,Ferraillage linteaux et raidisseurs,Zone 1,,18,kg
+2026-03-10,Ferraillage PH R+2,Zone 3,R+2,3000,kg
+2026-03-10,Ferraillage élévations R+2,Zone 4,R+2,24,Kg
+2026-03-10,Tirage des câbles PH R+2,,R+2,29,unités
+2026-03-10,Injection des câbles PH RDC,Zone 1,RDC,25,unités
+2026-03-10,Pose des réservations PH R+2,Zone 3,R+2,15,m²
+2026-03-10,Pose du garde corps PH R+2,Zone 3,R+2,34,ml
+2026-03-10,Maçonnerie RDC,Zone 2,RDC,70,m²
+2026-03-10,Maçonnerie R+1,Zone 1,R+1,60,m²
+2026-03-11,Injection des câbles PH RDC,,RDC,26,unités
+2026-03-11,Pose et finitions des câbles PH R+2,Zone 3,R+2,41,unités
+2026-03-11,Ferraillage linteaux et raidisseurs,Zone 1,,15,Kg
+2026-03-11,Ferraillage et coulage décrochement RDC,Zone 3,RDC,8,Kg
+2026-03-11,Ferraillage PH R+2,Zone 4,R+2,2900,Kg
+2026-03-11,Ferraillage Bande de clavetage PH R+1,Zone 3,R+1,74,Kg
+2026-03-11,Ferraillage élévations R+2,Zone 3,R+2,36,Kg
+2026-03-11,Coffrage poutres PH R+2,Zone 3,R+2,70,ml
+2026-03-11,Finition Coffrage PH R+2,Zone 3,R+2,110,m²
+2026-03-11,Coffrage PH R+3,Zone 1,R+3,70,m²
+2026-03-11,Coffrage et coulage décrochement jardinière,Zone 3,,11,ml
+2026-03-11,Coffrage et coulage élévations PH R+2,Zone 4,R+2,10.5,m3
+2026-03-12,Coffrage PH R+3,Zone 1,R+3,70,m²
+2026-03-12,Coffrage escalier,Zone 1,,56,m²
+2026-03-12,Coffrage et coulage élévations R+2,Zone 4,R+2,68,m²
+2026-03-12,Coulage PH R+2,Zone 4,R+2,228,m3
+2026-03-12,Coffrage poutres PH R+3,Zone 1,R+3,35,ml
+2026-03-12,Coffrage et coulage décrochement RDC,Zone 3,RDC,16,ml
+2026-03-12,Pose des PTE PH R+2,Zone 2,R+2,10,ml
+2026-03-12,Nettoyage,Zone 2,,,
+2026-03-12,Ferraillage escalier,Zone 1,,42,Kg
+2026-03-12,Ferraillage chainages et linteaux,Zone 2,,41,kg
+2026-03-12,Coupure des câbles tirés PH R+2,,R+2,48,unités
+2026-03-12,Ferraillage Rampe SSOL,Zone 3,SSOL,39,kg
+2026-03-12,Maçonnerie R+1,Zone 1,R+1,82,m²
+2026-03-12,Maçonnerie RDC,Zone 2,RDC,54,m²
+2026-03-13,Coffrage PH R+3,Zone 1,R+3,50,m²
+2026-03-13,Coffrage des poutres PH R+3,Zone 1,R+3,7,ml
+2026-03-13,Décoffrage dérochement RDC,Zone 3,RDC,12,ml
+2026-03-13,Coffrage décrochement RDC,Zone 3,RDC,10,ml
+2026-03-13,Coffrage de la rampe,Zone 3,,30,m²
+2026-03-13,Pose des PTE PH R+2,Zone 2,R+2,16,ml
+2026-03-13,Coffrage élévations R+3,Zone 4,R+3,18,ml
+2026-03-13,Nettoyage,Zone 4,,,
+2026-03-13,Ferraillage linteaux et raidisseurs,Zone 1,,8,kg
+2026-03-13,Ferraillage escalier,Zone 1,,10,kg
+2026-03-13,Ferraillage rampe,Zone 3,,9,kg
+2026-03-13,Ferraillage décrochement RDC,Zone 3,RDC,6,Kg
+2026-03-13,Maçonnerie SSOL,Zone 1,SSOL,20,m²
+2026-03-13,Maçonnerie RDC,Zone 2,RDC,56,m²
+2026-03-13,MaçonnerieR+1,Zone 1,R+1,77,m²
+2026-03-13,Coulage escalier,Zone 1,,9,m3
+2026-03-13,Injection des câbles PH R+1,Zone 1,R+1,30,unités
+2026-03-13,Tirage des câbles PH R+2,Zone 4,R+2,32,unités
+2026-03-14,Coffrage et coulage élévations R+3,Zone 4,R+3,7.5,m3
+2026-03-14,Ferraillage décrochement RDC,Zone 1,RDC,36,kg
+2026-03-14,Ferraillage acrotère R+1,Zone 1,R+1,9,kg
+2026-03-14,Ferraillage chainages et linteaux,Zone 2,,27,kg
+2026-03-14,Injection des câbles PH R+1,Zone 1,R+1,41,unités
+2026-03-14,Tirage des câbles PH R+2,Zone 4,R+2,39,unités
+2026-03-14,Ferraillage des élévations R+3,Zone 4,R+3,56,kg
+2026-03-14,Pose du garde-corps PH R+1,Zone 1,R+1,27,ml
+2026-03-14,Coffrage PH R+3,Zone 1,R+3,50,m²
+2026-03-14,Décoffrage des réservations PH R+2,Zone 3,R+2,23,m²
+2026-03-14,Pose des PTE PH R+2,Zone 2,R+2,20,ml
+2026-03-14,Coffrage décrochement RDC,Zone 1,RDC,18,ml
+2026-03-14,Maçonnerie SSOL,Zone 1,SSOL,26,m²
+2026-03-14,Décoffrage escaliers,Zone 1,,58,m²
+2026-03-14,Maçonnerie RDC,Zone 2,RDC,39,m²
+2026-03-14,Maçonnerie R+1,Zone 1,R+1,68,m²
+2026-03-15,Coffrage PH R+3,Zone 1,R+3,60,m²
+2026-03-15,Pose du garde-corps,Zone 1,,320,ml
+2026-03-15,Nettoyage,,,,
+2026-03-16,Ferraillage linteaux et raidisseurs,Zone 2,,12,kg
+2026-03-16,Ferraillage voile escaliers RDC,Zone 1,RDC,20,kg
+2026-03-16,Pose élévations R+3,Zone 3,R+3,38,kg
+2026-03-16,Tirage des câbles PH R+2,Zone 4,R+2,32,unités
+2026-03-16,Pose des freins des blocs des câbles PH R+2,Zone 4,R+2,35,unités
+2026-03-16,Maçonnerie SSOL,Zone 1,SSOL,20,m²
+2026-03-16,Maçonnerie RDC,Zone 2,RDC,34,m²
+2026-03-16,Maçonnerie R+1,Zone 2,R+1,50,m²
+2026-03-16,Décoffrage escaliers,Zone 2,,64,m²
+2026-03-16,Coffrage et coulage élévations R+3,Zone 4,R+3,8,m3
+2026-03-16,Coffrage des poutres PH R+3,Zone 1,R+3,23,ml
+2026-03-16,Décoffrage PH R+1,Zone 4,R+1,50,m²
+2026-03-16,Coffrage PH R+3,Zone 1,R+3,54,m²
+2026-03-16,Coffrage poinçonnement poteaux PH R+3,Zone 1,R+3,22,m²
+2026-03-16,Coulage rampe,Zone 3,,64,m3
+2026-03-16,Coffrage et coulage décrochement RDC,,RDC,16,ml
+2026-03-17,Démontage échafaudages RDC,Zone 4,RDC,13,unités
+2026-03-17,Décoffrage raidisseurs et chainages,Zone 1,,20,m²
+2026-03-17,Pose topik PH R+3,Zone 1,R+3,48,m²
+2026-03-17,Coffrage PH R+3,Zone 1,R+3,36,m²
+2026-03-17,Décoffrage élévations R+2,Zone 4,R+2,40,m²
+2026-03-17,Tirage des câbles PH R+2,,R+2,28,unités
+2026-03-17,Ferraillage chainages,,,18,kg
+2026-03-17,Nettoyage,,,,
+2026-03-17,Décoffrage décrochements RDC,,RDC,25,m²
+2026-03-17,Remblai périphérique,Zone 3,,70,ml
+2026-03-30,Coffrage poutres PH R+3,Zone 2,R+3,16,ml
+2026-03-30,Coffrage PH R+3,Zone 2,R+3,60,m²
+2026-03-30,Coffrage réservations PH R+3,Zone 1,R+3,20,m²
+2026-03-30,Pose des PTE,Zone 3,,10.5,ml
+2026-03-30,Pose Topik PH R+3,Zone 2,R+3,58,m²
+2026-03-30,Pose Topik PH R+3,Zone 4,R+3,58,m²
+2026-03-30,Décoffrage PH R+2,Zone 1,R+2,50,m²
+2026-03-30,Coffrage et coulage élévations R+3,Zone 3,R+3,20,m3
+2026-03-30,Coulage décrochement RDC,Zone 2,RDC,4,m3
+2026-03-30,Nettoyage,Zone 2,,,
+2026-03-30,Coupure des câbles,Zone 1,,30,unités
+2026-03-30,Traçage des câbles PH R+3,Zone 1,R+3,100,m²
+2026-03-30,Ferraillage des linteaux et des raidisseurs,Zone 1,,12,kg
+2026-03-30,Maçonnerie SSOL,Zone 4,SSOL,50,m²
+2026-03-31,Coffrage poutres PH R+3,Zone 2,R+3,35,ml
+2026-03-31,Coffrage PH R+3,Zone 1,R+3,68,m²
+2026-03-31,Coffrage PH R+3,Zone 2,R+3,68,m²
+2026-03-31,Coffrage et coulage élévations R+3,Zone 3,R+3,15,m3
+2026-03-31,Coffrage bâche à eau R+3,Zone 4,R+3,20,m²
+2026-03-31,Nettoyage,Zone 4,,,
+2026-03-31,Pose Topik PH R+3,Zone 4,R+3,50,m²
+2026-03-31,Décoffrage Topik PH R+2,Zone 4,R+2,53,m²
+2026-03-31,Ferraillage linteaux et raidisseurs,,,17,kg
+2026-03-31,Ferraillage poteaux,Zone 1,,23,kg
+2026-03-31,Maçonnerie SSOL,Zone 4,SSOL,50,m²
+2026-03-31,Coupure des câbles PH R+3,,R+3,44,unités
+2026-03-31,Traçage des câbles PH R+3,Zone 1,R+3,70,m²
+2026-04-01,Ferraillage Linteaux et raidisseurs,,,20,kg
+2026-04-01,Ferraillage poteaux escalier,Zone 3,,48,kg
+2026-04-01,Ferraillage des renforts des portes,Zone 3,,14,kg
+2026-04-01,Coupure des câbles,Zone 1,,40,unités
+2026-04-01,Injection des câbles PH R+1,,R+1,45,unités
+2026-04-01,Pose topik PH R+3,Zone 4,R+3,70,m²
+2026-04-01,Décoffrage PH R+2,Zone 4,R+2,64,m²
+2026-04-01,Coffrage poutres PH R+3,Zone 2,R+3,20,ml
+2026-04-01,Coffrage PH R+3,Zone 2,R+3,48,m²
+2026-04-01,Préparation des décaissées R+4,Zone 1,R+4,35,m²
+2026-04-01,1er rang de maçonnerie RDC terrasse,,RDC,20,m²
+2026-04-01,Rangement et nettoyage,,,,
+2026-04-01,Coffrage et coulage élévations R+3,Zone 3,R+3,9,m3
+2026-04-02,Coffrage escalier 1 et 2,Zone 2,,100,m²
+2026-04-02,Maçonnerie SSOL,,SSOL,56,m²
+2026-04-02,Coulage périphérique du bâche à eau R+3,Zone 4,R+3,7,m3
+2026-04-02,Pose PTE PH R+2,Zone 1,R+2,15,ml
+2026-04-02,Pose PTE PH R+2,Zone 3,R+2,15,ml
+2026-04-02,Décoffrage PH R+2,Zone 4,R+2,67,m²
+2026-04-02,Pose Topik PH R+3,Zone 4,R+3,64,m²
+2026-04-02,Coffrage et coulage élévations R+3,Zone 3,R+3,9.5,m3
+2026-04-02,Coffrage poutres PH R+3,Zone 1,R+3,30,ml
+2026-04-02,Coffrage PH R+3,Zone 1,R+3,76,m²
+2026-04-02,Ferraillage linteaux et raidisseurs,,,24,Kg
+2026-04-02,Ferraillage élévations R+3,Zone 3,R+3,48,Kg
+2026-04-02,Coupure des câbles,Zone 1,,40,unités
+2026-04-02,Injection des câbles PH R+1,,R+1,26,unités
+2026-04-02,Traçage des câbles PH R+3,Zone 1,R+3,80,m²
+2026-04-03,Maçonnerie ssol,Zone 4,SSOL,28,m²
+2026-04-03,Maçonnerie RDC,Zone 4,RDC,80,m²
+2026-04-03,Coffrage et coulage linteaux et raidisseurs RDC,Zone 4,RDC,21,ml
+2026-04-03,Maçonnerie R+1,Zone 1,R+1,60,m²
+2026-04-03,Coffrage et coulage linteaux et raidisseurs RDC,Zone 1,RDC,36,ml
+2026-04-03,Maçonnerie R+2,Zone 1,R+2,48,m²
+2026-04-03,Coffrage escaliers 1 et 2,Zone 1,,54,m²
+2026-04-03,Pose topik PH R+3,Zone 3,R+3,64,m²
+2026-04-03,Décoffrage PH R+2,Zone 4,R+2,72,m²
+2026-04-03,Coffrage poutres PH R+3,Zone 2,R+3,30,ml
+2026-04-03,Réservations bâche à eau SSOL,Zone 3,SSOL,30,ml
+2026-04-03,Ferraillage escalier 5,Zone 3,,43,kg
+2026-04-03,Ferraillage élévations,Zone 3,,38,kg
+2026-04-03,Ferraillage linteaux et raidisseurs,,,21,Kg
+2026-04-03,Coffrage et coulage élévations R+3,Zone 3,R+3,6.5,m3
+2026-04-03,Coffrage PH R+3,Zone 2,R+3,56,m²
+2026-04-03,Pose des PTE PH R+2,Zone 1,R+2,18,ml
+2026-04-03,Coupure des câbles,Zone 1,,43,Unit
+2026-04-03,Traçage des câbles PH R+3,Zone 1,R+3,74,m²
+2026-04-03,Injection PH RDC,,RDC,39,Unit
+2026-04-04,Coupure des câbles,Zone 1,,30,Unit
+2026-04-04,Traçage des câbles PH R+3,Zone 1,R+3,65,m²
+2026-04-04,Injection des câbles PH R+1,,R+1,25,Unit
+2026-04-04,Ferraillage escalier 2,Zone 1,,32,kg
+2026-04-04,Ferraillage linteaux et raidisseurs,Zone 3,,21,kg
+2026-04-04,Ferraillage des regards,Zone 2,,18,kg
+2026-04-04,Pose des PTE PH R+2,Zone 4,R+2,15,ml
+2026-04-04,Décoffrage Topik PH R+2,Zone 4,R+2,65,m²
+2026-04-04,Décoffrage poutres PH R+2,Zone 4,R+2,17,ml
+2026-04-04,Coffrage poutres PH R+3,Zone 1,R+3,24,ml
+2026-04-04,Grattage décrochement terrasse R+1,Zone 2,R+1,20,ml
+2026-04-04,Coffrage et coulage élévations R+3,Zone 3,R+3,10,m3
+2026-04-04,Pose Topik PH R+3,Zone 3,R+3,60,m²
+2026-04-04,Coffrage PH R+3,Zone 1,R+3,46,m²
+2026-04-04,Coffrage escalier 1 et 2,Zone 2,,74,m²
+2026-04-04,Maçonnerie ssol,Zone 4,SSOL,28,m²
+2026-04-04,Maçonnerie RDC,Zone 4,RDC,60,m²
+2026-04-04,Coffrage et coulage linteaux et raidisseurs RDC,Zone 4,RDC,55,ml
+2026-04-04,Maçonnerie R+1,Zone 1,R+1,70,m²
+2026-04-04,Maçonnerie R+2,Zone 1,R+2,45,m²
+2026-04-05,effectif,,,,
+2026-04-06,Pose PTE PH R+2,Zone 4,R+2,10,ml
+2026-04-06,Décoffrage PH R+2,Zone 4,R+2,75,m²
+2026-04-06,Décoffrage poutres PH R+2,Zone 4,R+2,18,ml
+2026-04-06,Coffrage et coulage décrochement RDC,Zone 1,RDC,45,ml
+2026-04-06,Pose du Jalmat rampe  (SSOL),Zone 3,SSOL,2,unit
+2026-04-06,Coffrage des gaines SSOL,Zone 2,SSOL,6,ml
+2026-04-06,Pose du garde-corps PH R+3,Zone 1,R+3,16,ml
+2026-04-06,Coffrage PH R+3,Zone 1,R+3,78,m²
+2026-04-06,Réglage des poutres PH R+3,Zone 1,R+3,56,ml
+2026-04-06,Coffrage des poutres PH R+3,Zone 1,R+3,21,ml
+2026-04-06,Pose des réservations bâche à eau SSOL,Zone 2,SSOL,6,m²
+2026-04-06,Coffrage et coulage élévations R+3,Zone 3,R+3,8.5,m3
+2026-04-06,Décoffrage bâche à eau R+3,Zone 4,R+3,36,m²
+2026-04-06,Maçonnerie SSOL,Zone 3,SSOL,28,m²
+2026-04-06,Coffrage et coulage des raidisseurs SSOL,Zone 3,SSOL,9,ml
+2026-04-06,Coffrage escaliers 1 et 2,Zone 2,,70,m²
+2026-04-06,Maçonnerie RDC,Zone 4,RDC,50,m²
+2026-04-06,Coffrage et coulage des raidisseurs RDC,Zone 4,RDC,22,ml
+2026-04-06,Ferraillage des gaines SSOL,Zone 2,SSOL,40,kg
+2026-04-06,Ferraillage des linteaux et raidisseurs,,,25,kg
+2026-04-06,Ferraillage poteau rampe,Zone 3,,20,kg
+2026-04-06,Ferraillage décrochement terrasse,Zone 2,Rooftop (Lower level),15,kg
+2026-04-06,Ferraillage escalier 2,Zone 1,,26,kg
+2026-04-06,Coupure des câbles,Zone 1,,40,unit
+2026-04-06,Injection des câbles PH R+1,,R+1,20,unit
+2026-04-06,Traçage des câbles PH R+3,Zone 1,R+3,65,m²
+2026-04-07,Pose des PTE PH R+2,Zone 4,R+2,20,ml
+2026-04-07,Décoffrage PH R+2,Zone 3,R+2,70,m²
+2026-04-07,Coffrage PH R+3,Zone 2,R+3,80,m²
+2026-04-07,Coffrage et coulage élévations R+3,Zone 3,R+3,10.5,m3
+2026-04-07,Nettoyage et grattage bande de clavetage R+2,,R+2,20,ml
+2026-04-07,Coupure des câbles (Y-Y),Zone 1,,35,Unit
+2026-04-07,Injection des câbles PH R+1,,R+1,20,Unit
+2026-04-07,Traçage des câbles PH R+3,Zone 1,R+3,78,m²
+2026-04-07,Ferraillage des regards SSOL,Zone 2,SSOL,38,kg
+2026-04-07,Ferraillage des élévations R+3,Zone 3,R+3,44,kg
+2026-04-07,Ferraillage des linteaux et raidisseurs,Zone 1,,27,kg
+2026-04-07,Maçonnerie SSOL,Zone 3,SSOL,26,m²
+2026-04-07,Coffrage et coulage des raidisseurs SSOL,Zone 3,SSOL,14,ml
+2026-04-07,Coffrage et coulage escalier 2,Zone 1,,56,m²
+2026-04-07,Coffrage escalier 1,Zone 2,,68,m²
+2026-04-07,Pose du garde-corps PH R+3,Zone 1,R+3,52,ml
+2026-04-07,Coffrage poinçonnement poteaux PH R+3,Zone 4,R+3,16,m²
+2026-04-07,Coffrage et coulage du décrochement R+1,Zone 2,R+1,40,ml
+2026-04-07,Coffrage et coulage poteau SSOL,Zone 3,SSOL,4.5,ml
+2026-04-07,Maçonnerie RDC,Zone 4,RDC,56,m²
+2026-04-07,Coffrage et coulage des raidisseurs RDC,Zone 4,RDC,39,ml
+2026-04-07,Maçonnerie R+1,Zone 4,R+1,,
+2026-04-07,Maçonnerie R+2,Zone 4,R+2,,
+2026-04-07,FOW - Formworks,Zone 4,,,
+2026-04-07,FOW - Formworks,Zone 4,,,
+2026-04-07,FOW - Formworks,Zone 4,,,

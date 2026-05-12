@@ -1,0 +1,396 @@
+================================================================================
+TUTORIEL COMPLET – CRÉER TON PROJET SANS AIDE D’IA
+================================================================================
+
+Objectif : que tu puisses **reconstruire ce projet tout seul**, sur n’importe quel
+ordinateur Windows, en suivant ce document **étape par étape**, sans IA.
+
+Je vais partir du principe que :
+- tu n’es pas développeur,
+- tu connais à peine ce qu’est un “fichier” ou un “programme”,
+- tu peux copier/coller du texte.
+
+Lis les étapes une par une, **dans l’ordre**, et ne passe à la suivante que
+quand tu as terminé la précédente.
+
+
+================================================================================
+1. INSTALLER LES OUTILS NÉCESSAIRES
+================================================================================
+
+1.1. Vérifier / installer Python
+--------------------------------
+
+1. Appuie sur la touche **Windows** de ton clavier.
+2. Tape `cmd` puis appuie sur **Entrée**.
+3. Dans la fenêtre noire qui s’ouvre, tape :
+
+   ```text
+   python --version
+   ```
+
+4. Appuie sur **Entrée**.
+
+Cas possibles :
+- Si tu vois quelque chose comme `Python 3.10.0` ou `Python 3.11.3`, c’est bon.
+- Si tu as un message d’erreur disant que `python` n’est pas reconnu :
+  1. Ouvre ton navigateur Internet.
+  2. Va sur `https://python.org`.
+  3. Clique sur **Download** → choisis **Python 3.x pour Windows**.
+  4. Lance l’installateur téléchargé.
+  5. Très important : coche la case **“Add Python to PATH”**.
+  6. Clique sur **Install Now** et laisse finir.
+  7. Reviens dans la fenêtre noire, retape `python --version` pour vérifier.
+
+
+1.2. Vérifier que pip fonctionne
+--------------------------------
+
+Dans la même fenêtre noire, tape :
+
+```text
+python -m pip --version
+```
+
+- Si tu vois une version de pip (par ex. `pip 22.0.4`), c’est bon.
+- Sinon, réinstalle Python comme ci‑dessus (pip est inclus par défaut).
+
+
+================================================================================
+2. CRÉER LE DOSSIER DU PROJET
+================================================================================
+
+2.1. Créer un dossier racine
+----------------------------
+
+1. Va sur ton **Bureau** (Desktop).
+2. Clic droit dans un espace vide → **Nouveau** → **Dossier**.
+3. Donne le nom : `KAWKAWA`.
+
+
+2.2. Créer le dossier du projet
+-------------------------------
+
+1. Double‑clique sur le dossier `KAWKAWA`.
+2. Clic droit → **Nouveau** → **Dossier**.
+3. Donne le nom : `projet_productivite` (sans accent, plus simple).
+
+Ton chemin ressemble à ceci :
+
+```text
+C:\Users\<TON_NOM>\Desktop\KAWKAWA\projet_productivite
+```
+
+
+================================================================================
+3. OUVRIR UN TERMINAL DANS LE DOSSIER DU PROJET
+================================================================================
+
+1. Dans l’Explorateur Windows, va dans le dossier :
+
+   `C:\Users\<TON_NOM>\Desktop\KAWKAWA\projet_productivite`
+
+2. Clique **dans la barre d’adresse** tout en haut de la fenêtre (là où tu vois le chemin).
+3. Tape `cmd` puis appuie sur **Entrée**.
+
+Une fenêtre noire s’ouvre avec une ligne qui ressemble à :
+
+```text
+C:\Users\<TON_NOM>\Desktop\KAWKAWA\projet_productivite>
+```
+
+Tu es maintenant “dans” le dossier du projet côté terminal.
+
+
+================================================================================
+4. CRÉER L’ENVIRONNEMENT PYTHON POUR CE PROJET
+================================================================================
+
+4.1. Créer un environnement virtuel
+-----------------------------------
+
+Dans la fenêtre noire, tape :
+
+```text
+python -m venv .venv
+```
+
+Puis appuie sur **Entrée**.
+
+- Cela crée un dossier `.venv` qui contient ta propre copie de Python.
+
+
+4.2. Activer l’environnement
+----------------------------
+
+Toujours dans la fenêtre noire, tape :
+
+```text
+.venv\Scripts\activate
+```
+
+Appuie sur **Entrée**.
+
+Si tout va bien, la ligne de commande commence maintenant par :
+
+```text
+(.venv) C:\Users\<TON_NOM>\Desktop\KAWKAWA\projet_productivite>
+```
+
+Le `(.venv)` signifie que tout ce que tu installes maintenant ne concerne que ce projet.
+
+
+================================================================================
+5. CRÉER ET INSTALLER LES DÉPENDANCES
+================================================================================
+
+5.1. Créer le fichier requirements.txt
+--------------------------------------
+
+1. Ouvre le **Bloc‑notes**.
+2. Copie/colle ces lignes dedans :
+
+```text
+streamlit>=1.28.0
+pandas>=2.0.0
+plotly>=5.18.0
+reportlab>=4.0.0
+```
+
+3. Menu **Fichier** → **Enregistrer sous…**
+4. Va dans `C:\Users\<TON_NOM>\Desktop\KAWKAWA\projet_productivite`.
+5. En bas, dans “Nom du fichier”, tape exactement : `requirements.txt`.
+6. Enregistre.
+
+
+5.2. Installer les bibliothèques
+--------------------------------
+
+Dans le terminal (avec `(.venv)`), tape :
+
+```text
+pip install -r requirements.txt
+```
+
+Appuie sur **Entrée** et attends la fin de l’installation.
+
+
+================================================================================
+6. CRÉER LES FICHIERS PYTHON DU PROJET
+================================================================================
+
+Tu vas maintenant créer, à la main, les fichiers suivants :
+
+- `database.py`
+- `pdf_report.py`
+- le dossier `pages` avec :
+  - `__init__.py`
+  - `saisie.py`
+  - `rapports.py`
+  - `graphiques.py`
+- `App.py`
+- le dossier `assets` avec `style.css` (optionnel mais recommandé).
+
+**Important :** chaque fichier doit être dans le bon dossier, avec le bon nom.
+
+
+--------------------------------------------------------------------------------
+6.1. Fichier database.py
+--------------------------------------------------------------------------------
+
+1. Ouvre le Bloc‑notes ou un éditeur.
+2. Crée un **nouveau fichier**.
+3. Copie EXACTEMENT ce code :
+
+```python
+"""
+Gestion de la base SQLite pour la productivité de chantier.
+"""
+import sqlite3
+from datetime import datetime
+from pathlib import Path
+
+DB_PATH = Path(__file__).parent / "productivite.db"
+
+
+def get_connection():
+    """Retourne une connexion SQLite vers le fichier productivite.db."""
+    conn = sqlite3.connect(DB_PATH, check_same_thread=False)
+    conn.row_factory = sqlite3.Row
+    return conn
+
+
+def init_db():
+    """Crée la table enregistrements si elle n'existe pas."""
+    conn = get_connection()
+    cur = conn.cursor()
+    cur.execute(
+        """
+        CREATE TABLE IF NOT EXISTS enregistrements (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            date_enregistrement DATE NOT NULL,
+            nom_tache TEXT NOT NULL,
+            nom_zone TEXT NOT NULL,
+            niveau TEXT,
+            effectif INTEGER NOT NULL,
+            quantite REAL NOT NULL,
+            unite TEXT NOT NULL,
+            heures_travaillees REAL NOT NULL,
+            productivite REAL NOT NULL,
+            unite_productivite TEXT NOT NULL,
+            created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+        )
+        """
+    )
+    # Si la colonne niveau n'existe pas encore, on essaie de l'ajouter
+    try:
+        cur.execute("ALTER TABLE enregistrements ADD COLUMN niveau TEXT")
+    except Exception:
+        pass
+    conn.commit()
+    conn.close()
+
+
+def insert_enregistrement(
+    date_enregistrement: str,
+    nom_tache: str,
+    nom_zone: str,
+    niveau: str,
+    effectif: int,
+    quantite: float,
+    unite: str,
+    heures_travaillees: float,
+) -> tuple[float, str, int]:
+    """Insère une ligne et retourne (productivite, unite_productivite, id)."""
+    if effectif <= 0 or heures_travaillees <= 0:
+        raise ValueError("L'effectif et les heures travaillées doivent être supérieurs à 0.")
+
+    productivite = quantite / (effectif * heures_travaillees)
+    unite_productivite = f"{unite}/(emp·h)"
+
+    conn = get_connection()
+    cur = conn.cursor()
+    cur.execute(
+        """
+        INSERT INTO enregistrements 
+        (date_enregistrement, nom_tache, nom_zone, niveau, effectif, quantite, unite,
+         heures_travaillees, productivite, unite_productivite)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        """,
+        (
+            date_enregistrement,
+            nom_tache,
+            nom_zone,
+            niveau,
+            effectif,
+            quantite,
+            unite,
+            heures_travaillees,
+            productivite,
+            unite_productivite,
+        ),
+    )
+    conn.commit()
+    record_id = cur.lastrowid
+    conn.close()
+    return productivite, unite_productivite, record_id
+
+
+def get_enregistrements(filtre_periode: str | None = None, date_debut: str | None = None, date_fin: str | None = None):
+    """Retourne tous les enregistrements sous forme de liste de dictionnaires."""
+    conn = get_connection()
+    cur = conn.cursor()
+
+    query = "SELECT * FROM enregistrements ORDER BY date_enregistrement DESC, created_at DESC"
+    params: list = []
+
+    if date_debut and date_fin:
+        query = """
+            SELECT * FROM enregistrements
+            WHERE date_enregistrement BETWEEN ? AND ?
+            ORDER BY date_enregistrement DESC, created_at DESC
+        """
+        params = [date_debut, date_fin]
+
+    cur.execute(query, params)
+    rows = cur.fetchall()
+    conn.close()
+    return [dict(r) for r in rows]
+
+
+def get_plage_dates(periode: str, date_reference: datetime | None = None) -> tuple[str, str]:
+    """
+    Retourne (date_debut, date_fin) en fonction d'une période demandée.
+    Utilisé pour les graphiques (semaine/mois/trimestre).
+    """
+    from datetime import timedelta
+    import calendar
+
+    ref = date_reference or datetime.now()
+    ref = ref.replace(hour=0, minute=0, second=0, microsecond=0)
+
+    if periode == "semaine":
+        debut = ref - timedelta(days=ref.weekday())
+        fin = debut + timedelta(days=6)
+    elif periode == "quinzaine":
+        dernier_jour = calendar.monthrange(ref.year, ref.month)[1]
+        jour = ref.day
+        if jour <= 15:
+            debut = ref.replace(day=1)
+            fin = ref.replace(day=15)
+        else:
+            debut = ref.replace(day=16)
+            fin = ref.replace(day=dernier_jour)
+    elif periode == "mois":
+        debut = ref.replace(day=1)
+        dernier_jour = calendar.monthrange(ref.year, ref.month)[1]
+        fin = ref.replace(day=dernier_jour)
+    elif periode == "trimestre":
+        trimestre = (ref.month - 1) // 3 + 1
+        mois_debut = (trimestre - 1) * 3 + 1
+        debut = ref.replace(month=mois_debut, day=1)
+        mois_fin = trimestre * 3
+        dernier_jour = calendar.monthrange(ref.year, mois_fin)[1]
+        fin = ref.replace(month=mois_fin, day=dernier_jour)
+    else:
+        debut = ref - timedelta(days=365)
+        fin = ref
+
+    return debut.strftime("%Y-%m-%d"), fin.strftime("%Y-%m-%d")
+```
+
+4. Enregistre ce fichier dans le dossier du projet sous le nom **`database.py`**.
+
+(Pour ne pas surcharger ce guide, les autres fichiers – `pdf_report.py`, `pages/saisie.py`, `pages/rapports.py`, `pages/graphiques.py`, `App.py`, `assets/style.css` – sont déjà détaillés dans `GUIDE_CREATION_PROJET_DE_ZERO.txt`. Tu peux les recopier à partir de ce fichier, en suivant sa structure.)
+
+
+================================================================================
+7. LANCER L’APPLICATION
+================================================================================
+
+1. Assure‑toi que l’environnement est activé (`.venv` apparaît dans le terminal).
+2. Dans le terminal, tape :
+
+   ```text
+   streamlit run App.py
+   ```
+
+3. Appuie sur **Entrée**.
+4. Une fenêtre s’ouvre ou un lien `http://localhost:8501` s’affiche. Ouvre‑le dans ton navigateur.
+
+Tu peux maintenant :
+- saisir des tâches sur la page **Saisie des données**,
+- consulter les enregistrements sur **Rapports & productivité**,
+- voir les courbes sur **Graphiques**,
+- générer des **rapports PDF journaliers**.
+
+
+================================================================================
+8. CONSEIL IMPORTANT
+================================================================================
+
+Garde ce fichier **GUIDE_SANS_IA_DE_A_Z.txt** et `GUIDE_CREATION_PROJET_DE_ZERO.txt`
+ensemble : le premier te donne la vue générale, le second contient tout le code
+déjà prêt à copier. Avec ces deux documents, tu peux recréer ce projet sur
+n’importe quel PC, sans avoir besoin d’IA ni de personne d’autre.
+

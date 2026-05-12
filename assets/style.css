@@ -1,0 +1,364 @@
+/* === Suivi Productivité Chantier - UI/UX inspiré Framer === */
+/* High-fidelity, espacement généreux, micro-interactions fluides */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --terracotta: #C45C3E;
+  --terracotta-hover: #B35034;
+  --terracotta-light: #E8A090;
+  --terracotta-glow: rgba(196, 92, 62, 0.2);
+  --slate: #2D3748;
+  --slate-dark: #1A202C;
+  --slate-light: #4A5568;
+  --sand: #F5E6D3;
+  --sand-dark: #E8D4BC;
+  --steel: #4A5568;
+  --success: #38A169;
+  --success-hover: #2F855A;
+  --success-light: #9AE6B4;
+  --border: rgba(226, 232, 240, 0.12);
+  --border-strong: rgba(226, 232, 240, 0.2);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.12), 0 4px 6px -4px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 0 8px 10px -6px rgba(0, 0, 0, 0.08);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-lg: 20px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --transition: 0.28s var(--ease-out);
+  --transition-fast: 0.18s var(--ease-out);
+}
+
+/* Base - fond sombre raffiné, style Framer */
+.stApp {
+  background: #111318 !important;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  min-height: 100vh;
+  color: #E2E8F0 !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.stApp::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(196, 92, 62, 0.12) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 40% at 100% 50%, rgba(45, 55, 72, 0.25) 0%, transparent 50%),
+    radial-gradient(ellipse 50% 30% at 0% 80%, rgba(196, 92, 62, 0.06) 0%, transparent 45%);
+  pointer-events: none;
+  z-index: 0;
+}
+/* Texte principal */
+.main,
+.main p,
+.main span,
+.main label,
+.main .stMarkdown,
+.main [data-testid="stMarkdown"] {
+  color: #E2E8F0 !important;
+}
+.main label {
+  color: #A0AEC0 !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em;
+}
+
+/* Zone principale - espacement généreux type Framer */
+.main .block-container {
+  padding-top: 2.5rem;
+  padding-bottom: 4rem;
+  padding-left: 2.5rem;
+  padding-right: 2.5rem;
+  max-width: 960px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Titres - hiérarchie typographique soignée */
+.page-title {
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+  color: #F7FAFC !important;
+  margin-bottom: 0.5rem !important;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  animation: fadeInUp 0.6s var(--ease-out);
+}
+.page-subtitle {
+  font-size: 1.0625rem !important;
+  color: #A0AEC0 !important;
+  margin-bottom: 2rem !important;
+  line-height: 1.5;
+  max-width: 36em;
+  animation: fadeInUp 0.6s var(--ease-out) 0.06s both;
+}
+.main [data-testid="column"] {
+  animation: fadeInUp 0.5s var(--ease-out) both;
+}
+.main [data-testid="column"]:nth-of-type(1) { animation-delay: 0.08s; }
+.main [data-testid="column"]:nth-of-type(2) { animation-delay: 0.14s; }
+.main [data-testid="column"]:nth-of-type(3) { animation-delay: 0.2s; }
+
+/* Sous-titres de section (Identification, Production, etc.) */
+.main h4 {
+  font-size: 0.8125rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #A0AEC0 !important;
+  margin-top: 0 !important;
+  margin-bottom: 1rem !important;
+}
+
+/* Séparateur horizontal plus discret */
+.main hr {
+  border: none !important;
+  height: 1px !important;
+  background: var(--border) !important;
+  margin: 2rem 0 !important;
+}
+
+/* Sidebar - navigation */
+/* Masquer la navigation automatique multipage de Streamlit (pages/), on utilise le radio personnalisé */
+[data-testid="stSidebarNavItems"] {
+  display: none !important;
+}
+
+[data-testid="stSidebar"] {
+  background: rgba(26, 32, 44, 0.94) !important;
+  border-right: 1px solid var(--border);
+  padding-top: 1.5rem !important;
+}
+
+[data-testid="stSidebar"] .stMarkdown {
+  color: rgba(255,255,255,0.92) !important;
+}
+
+/* Titre sidebar - style nav brand */
+[data-testid="stSidebar"] h2 {
+  font-size: 0.9375rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5) !important;
+  margin-bottom: 1rem !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] {
+  gap: 0.375rem;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] > label {
+  padding: 0.75rem 1.125rem;
+  border-radius: var(--radius-sm);
+  transition: background var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+  font-weight: 500;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] > label:hover {
+  background: rgba(255,255,255,0.06);
+  transform: translateX(2px);
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] > label[data-checked="true"] {
+  background: var(--terracotta) !important;
+  color: white !important;
+  box-shadow: 0 2px 8px var(--terracotta-glow);
+}
+
+/* Cartes - style Framer : profondeur douce, bords nets */
+[data-testid="stExpander"] {
+  background: rgba(30, 36, 48, 0.8) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: var(--shadow), 0 0 0 1px var(--border) !important;
+  border: 1px solid var(--border) !important;
+  overflow: hidden;
+  transition: box-shadow var(--transition), transform var(--transition), border-color var(--transition);
+}
+
+[data-testid="stExpander"]:hover {
+  box-shadow: var(--shadow-lg), 0 0 0 1px var(--border-strong) !important;
+  border-color: var(--border-strong) !important;
+}
+
+[data-testid="stExpander"] .stMarkdown,
+[data-testid="stExpander"] p {
+  color: #E2E8F0 !important;
+}
+
+/* Boutons - micro-interactions type Framer */
+.stButton > button {
+  background: var(--terracotta) !important;
+  color: white !important;
+  font-weight: 600 !important;
+  font-family: 'DM Sans', sans-serif !important;
+  border-radius: var(--radius-sm) !important;
+  padding: 0.625rem 1.5rem !important;
+  border: none !important;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 2px 8px var(--terracotta-glow) !important;
+  transition: transform var(--transition-fast), box-shadow var(--transition), background var(--transition-fast) !important;
+}
+
+.stButton > button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px var(--terracotta-glow), 0 2px 4px rgba(0,0,0,0.08) !important;
+  background: var(--terracotta-hover) !important;
+}
+
+.stButton > button:active {
+  transform: translateY(0);
+  transition-duration: 0.1s;
+}
+
+/* Inputs - champs épurés, focus ring net */
+[data-testid="stTextInput"] input,
+[data-testid="stNumberInput"] input {
+  border-radius: var(--radius-sm) !important;
+  border: 1px solid var(--border-strong) !important;
+  background: rgba(26, 32, 44, 0.8) !important;
+  color: #F7FAFC !important;
+  padding: 0.625rem 0.875rem !important;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast) !important;
+}
+
+[data-testid="stTextInput"] input:hover,
+[data-testid="stNumberInput"] input:hover {
+  border-color: rgba(226, 232, 240, 0.35) !important;
+}
+
+[data-testid="stTextInput"] input:focus,
+[data-testid="stNumberInput"] input:focus {
+  border-color: var(--terracotta) !important;
+  box-shadow: 0 0 0 3px var(--terracotta-glow) !important;
+  outline: none !important;
+}
+
+/* Sélecteurs */
+[data-testid="stSelectbox"] > div {
+  border-radius: var(--radius-sm) !important;
+}
+
+/* Métriques - cartes KPI type Framer */
+[data-testid="stMetric"] {
+  background: rgba(30, 36, 48, 0.8) !important;
+  padding: 1.25rem 1.5rem !important;
+  border-radius: var(--radius) !important;
+  box-shadow: var(--shadow), 0 0 0 1px var(--border) !important;
+  border: 1px solid var(--border) !important;
+  transition: box-shadow var(--transition), transform var(--transition-fast) !important;
+}
+
+[data-testid="stMetric"]:hover {
+  box-shadow: var(--shadow-lg), 0 0 0 1px var(--border-strong) !important;
+  transform: translateY(-1px);
+}
+
+[data-testid="stMetric"] label {
+  font-family: 'DM Sans', sans-serif !important;
+  color: #A0AEC0 !important;
+  font-weight: 500 !important;
+  font-size: 0.875rem !important;
+  letter-spacing: 0.02em;
+}
+
+[data-testid="stMetric"] [data-testid="stMetricValue"] {
+  font-family: 'JetBrains Mono', monospace !important;
+  color: #F7FAFC !important;
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+}
+
+/* Graphiques - conteneur et fond homogènes avec la page */
+.js-plotly-plot {
+  border-radius: var(--radius) !important;
+  overflow: hidden;
+  box-shadow: var(--shadow), 0 0 0 1px var(--border) !important;
+}
+
+.js-plotly-plot .plotly .main-svg {
+  background: transparent !important;
+}
+
+/* Animations - courbe Framer-like */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+[data-testid="stExpander"],
+[data-testid="stMetric"] {
+  animation: fadeInUp 0.5s var(--ease-out) both;
+}
+
+/* Message de succès - style alerte épuré */
+[data-testid="stSuccess"] {
+  background: rgba(56, 161, 105, 0.12) !important;
+  border-radius: var(--radius-sm) !important;
+  border: 1px solid rgba(56, 161, 105, 0.35) !important;
+  color: #9AE6B4 !important;
+}
+
+/* Tables - cartes données */
+[data-testid="stDataFrame"] {
+  border-radius: var(--radius) !important;
+  overflow: hidden;
+  box-shadow: var(--shadow), 0 0 0 1px var(--border) !important;
+  background: rgba(30, 36, 48, 0.6) !important;
+}
+
+[data-testid="stCaptionContainer"] {
+  color: #CBD5E0 !important;
+}
+
+/* Date input & selectbox - texte lisible */
+[data-testid="stSelectbox"] label,
+[data-testid="stSelectbox"] div {
+  color: #E2E8F0 !important;
+}
+
+/* Téléchargement PDF - bouton secondaire cohérent */
+.stDownloadButton > button {
+  background: var(--success) !important;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 2px 8px rgba(56, 161, 105, 0.25) !important;
+  transition: transform var(--transition-fast), box-shadow var(--transition) !important;
+}
+
+.stDownloadButton > button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(56, 161, 105, 0.3) !important;
+  background: var(--success-hover) !important;
+}
+
+/* Barre de défilement - discrète */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2D3748;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--terracotta);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--terracotta-hover);
+}

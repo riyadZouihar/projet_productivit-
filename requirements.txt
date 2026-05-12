@@ -1,0 +1,6 @@
+streamlit>=1.28.0
+pandas>=2.0.0
+plotly>=5.18.0
+reportlab>=4.0.0
+# Requis par ReportLab (images) : version explicite pour éviter une install Pillow cassée sous Windows
+pillow>=10.0.0
