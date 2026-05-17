@@ -36,9 +36,10 @@ Ne pas installer un paquet nommé **PIL** seul sur PyPI ; seul **pillow** est le
 
 ## Fonctionnalités
 
-1. **Saisie des données** — Formulaire : date, nom de la tâche, zone, effectif, quantité (avec unité : m², m, m³, etc.), heures travaillées. Calcul de la productivité = quantité / (effectif × temps), génération du rapport PDF.
-2. **Rapports & productivité** — Liste des enregistrements, filtre par date, téléchargement du rapport PDF pour chaque enregistrement.
-3. **Graphiques** — Visualisation de la productivité avec filtre par période : semaine, quinzaine, mois, trimestre.
+1. **Tableau de bord** — Page d'accueil : indicateurs clés, graphique des 14 derniers jours, répartition par type de travaux, dernières saisies et accès rapide aux modules.
+2. **Saisie des données** — Formulaire : date, nom de la tâche, zone, effectif, quantité (avec unité : m², m, m³, etc.), heures travaillées. Calcul de la productivité = quantité / (effectif × temps), génération du rapport PDF.
+3. **Rapports & productivité** — Liste des enregistrements, filtre par date, téléchargement du rapport PDF pour chaque enregistrement.
+4. **Graphiques** — Visualisation de la productivité avec filtre par période : semaine, quinzaine, mois, trimestre.
 
 ## Données
 

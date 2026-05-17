@@ -140,55 +140,28 @@ def render():
         st.plotly_chart(fig2, use_container_width=True)
 
     # Graphique 3 : suivi global par tâche (zones + niveaux combinés)
+    from chart_utils import filter_famille, evolution_globale_figure, moyenne_h_personne_m3
+
     st.markdown("#### Évolution globale par tâche")
     tache_globale = st.selectbox(
         "Filtrer la tâche",
         options=["Coffrage", "Coulage", "Ferraillage"],
         help="Regroupe toutes les zones et tous les niveaux pour la famille choisie.",
     )
-    mot_cle = tache_globale.lower()
-    mask_famille = df["nom_tache"].fillna("").astype(str).str.lower().str.contains(mot_cle, na=False)
-    df_famille = df[mask_famille].copy()
+    df_famille = filter_famille(df, tache_globale.lower())
 
     if df_famille.empty:
         st.info(f"Aucune donnée trouvée pour « {tache_globale} » sur cette période.")
     else:
-        # Agrégation jour par jour sur la productivité d'origine (sans conversion).
-        df_jour = (
-            df_famille.groupby("date_enregistrement", as_index=False)["productivite"]
-            .mean()
-            .sort_values("date_enregistrement")
-        )
-        fig3 = px.line(
-            df_jour,
-            x="date_enregistrement",
-            y="productivite",
-            markers=True,
-            title=f"Évolution globale — {tache_globale} (zones et niveaux combinés)",
-            labels={
-                "date_enregistrement": "Date",
-                "productivite": "Productivité",
-            },
-        )
-        fig3.update_layout(**layout_dark)
-        fig3.update_xaxes(dtick="D1", tickformat="%d/%m")
-        st.plotly_chart(fig3, use_container_width=True)
+        fig3, _ = evolution_globale_figure(df_famille, tache_globale)
+        if fig3:
+            fig3.update_layout(**layout_dark)
+            st.plotly_chart(fig3, use_container_width=True)
 
-        # Affichage demandé en h.personne/m3 (inverse de m3/(personne.h)).
-        df_h = df_famille.copy()
-        df_h["quantite_num"] = pd.to_numeric(df_h["quantite"], errors="coerce")
-        df_h["effectif_num"] = pd.to_numeric(df_h["effectif"], errors="coerce")
-        df_h["heures_num"] = pd.to_numeric(df_h["heures_travaillees"], errors="coerce")
-        unite_norm = df_h["unite"].fillna("").astype(str).str.lower().str.replace("³", "3", regex=False)
-        mask_m3 = unite_norm.isin(["m3"])
-        mask_valid = mask_m3 & (df_h["quantite_num"] > 0) & (df_h["effectif_num"] > 0) & (df_h["heures_num"] > 0)
-        df_h = df_h[mask_valid].copy()
-
-        if df_h.empty:
+        moyenne_hpm3 = moyenne_h_personne_m3(df_famille)
+        if moyenne_hpm3 is None:
             st.caption("Moyenne h.personne/m3 indisponible : aucune ligne m3 valide dans ce filtre.")
         else:
-            df_h["h_personne_par_m3"] = (df_h["effectif_num"] * df_h["heures_num"]) / df_h["quantite_num"]
-            moyenne_hpm3 = df_h["h_personne_par_m3"].mean()
             st.metric("Productivité moyenne", f"{moyenne_hpm3:.2f} h.personne/m3")
 
     # Indicateurs résumés

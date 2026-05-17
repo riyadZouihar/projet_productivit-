@@ -485,7 +485,7 @@ date_enregistrement,nom_tache,nom_zone,niveau,quantite,unite
 2026-03-16,Coffrage PH R+3,Zone 1,R+3,54,m²
 2026-03-16,Coffrage poinçonnement poteaux PH R+3,Zone 1,R+3,22,m²
 2026-03-16,Coulage rampe,Zone 3,,64,m3
-2026-03-16,Coffrage et coulage décrochement RDC,,RDC,16,ml
+2026-03-16,Coffrage et coulage décrochement RDC,Zone 3,RDC,16,ml
 2026-03-17,Démontage échafaudages RDC,Zone 4,RDC,13,unités
 2026-03-17,Décoffrage raidisseurs et chainages,Zone 1,,20,m²
 2026-03-17,Pose topik PH R+3,Zone 1,R+3,48,m²

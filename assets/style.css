@@ -81,6 +81,39 @@
   z-index: 1;
 }
 
+/* Tableau de bord — zone plus large */
+.main:has(.dashboard-hero) .block-container {
+  max-width: 1180px;
+}
+
+.dashboard-hero {
+  margin-bottom: 0.5rem;
+}
+
+.dash-nav-card {
+  background: rgba(30, 36, 48, 0.85);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.35rem;
+  margin-bottom: 0.75rem;
+  box-shadow: var(--shadow);
+  min-height: 5.5rem;
+}
+
+.dash-nav-title {
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  color: #F7FAFC !important;
+  margin: 0 0 0.35rem 0 !important;
+}
+
+.dash-nav-desc {
+  font-size: 0.875rem !important;
+  color: #A0AEC0 !important;
+  margin: 0 !important;
+  line-height: 1.45 !important;
+}
+
 /* Titres - hiérarchie typographique soignée */
 .page-title {
   font-family: 'DM Sans', sans-serif !important;
