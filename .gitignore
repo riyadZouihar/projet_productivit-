@@ -1,11 +1,11 @@
 # Environnement virtuel
-.venv/
+!.venv/
 venv/
 env/
 
 # Python
-__pycache__/
-*.py[cod]
+!__pycache__/
+!*.py[cod]
 *$py.class
 *.egg-info/
 .eggs/
@@ -13,7 +13,7 @@ dist/
 build/
 
 # Base locale (recréée au lancement ; décommentez si vous voulez versionner la DB)
-productivite.db
+!productivite.db
 
 # Streamlit secrets
 .streamlit/secrets.toml
@@ -23,3 +23,4 @@ Thumbs.db
 .DS_Store
 *.swp
 .idea/
+
